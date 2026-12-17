@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">📍 Brasil<br>📓 Estudante de Análise e Desenvolvimento de Sistemas na FATEC<br></p>
+<p align="left">📍 Brasil<br>📓 Tecnólogo de Análise e Desenvolvimento de Sistemas na FATEC<br></p>
 <p>📚Técnico em Desenvolvimento de Sistemas da ETEC<br></p>
 
 ###
